@@ -1,0 +1,14 @@
+[project]
+name = "qd-md-stats"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ase>=3.27.0",
+    "mdanalysis>=2.10.0",
+    "mypy>=1.19.1",
+    "pandas>=3.0.0",
+    "scipy>=1.17.0",
+    "vulture>=2.14",
+]
